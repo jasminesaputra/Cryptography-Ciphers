@@ -1,4 +1,4 @@
-============================================================
+
 PROJECT: CLASSIC CRYPTOGRAPHY WEB-BASED CALCULATOR
 SEMESTER: GENAP 2025/2026
 ============================================================
@@ -77,4 +77,4 @@ Step 4: Run the Application
 - ciphers_web.py: Main source code containing UI and Algorithm logic.
 - requirements.txt: List of necessary Python libraries.
 - README.txt: Logic documentation and setup guide.
-============================================================
+
